@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>WalletConnect DApp</title>
+  <script src="https://unpkg.com/web3@1.10.0/dist/web3.min.js"></script>
+  <script src="https://unpkg.com/@walletconnect/web3-provider/dist/umd/index.min.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>WalletConnect DApp 🚀</h2>
+  <button onclick="connectWallet()">🔗 Connect Wallet</button>
+  <p id="account"></p>
+  <input id="newMessage" placeholder="Enter new message"/>
+  <button onclick="updateMessage()">Update Message</button>
+  <p>Stored message: <span id="storedMessage"></span></p>
+
+  <script src="app.js"></script>
+</body>
+</html>
